@@ -1,0 +1,40 @@
+{
+  "scenario": "simulated_partial_stream",
+  "request_id": "1362469d-abf7-4be7-be03-8139ab5582bf",
+  "events": [
+    [
+      "start",
+      {
+        "request_id": "1362469d-abf7-4be7-be03-8139ab5582bf",
+        "replay": false
+      }
+    ],
+    [
+      "text",
+      {
+        "text": "Незавершённый фрагмент"
+      }
+    ],
+    [
+      "finish",
+      {
+        "state": "error",
+        "error": "ReadError"
+      }
+    ]
+  ],
+  "state": "error",
+  "saved_answer": null,
+  "model_calls": 1,
+  "provider_attempts": [
+    {
+      "step": 1,
+      "model": "qwen3:4b",
+      "attempt": 1,
+      "outcome": "error",
+      "duration_ms": 0,
+      "http_status": 200
+    }
+  ],
+  "partial_turn_in_next_prompt": false
+}

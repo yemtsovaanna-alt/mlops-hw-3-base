@@ -1,0 +1,38 @@
+{
+  "scenario": "simulated_429_recovery",
+  "request_id": "ed6c191f-a678-4fc7-be78-928f402df32f",
+  "state": "completed",
+  "model_calls": 2,
+  "provider_attempts": [
+    {
+      "step": 1,
+      "model": "qwen3:4b",
+      "attempt": 1,
+      "outcome": "retry",
+      "duration_ms": 0,
+      "http_status": 429,
+      "wait_seconds": 0.2
+    },
+    {
+      "step": 1,
+      "model": "qwen3:4b",
+      "attempt": 2,
+      "outcome": "ok",
+      "duration_ms": 2,
+      "http_status": 200
+    }
+  ],
+  "events": [
+    {
+      "request_id": "ed6c191f-a678-4fc7-be78-928f402df32f",
+      "replay": false
+    },
+    {
+      "text": "Готово."
+    },
+    {
+      "state": "completed",
+      "error": null
+    }
+  ]
+}

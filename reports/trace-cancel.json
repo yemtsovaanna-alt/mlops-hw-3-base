@@ -1,0 +1,19 @@
+{
+  "request_id": "140119d9-77c9-4e5b-b93a-94bb91f2bbf7",
+  "state": "cancelled",
+  "error": "client_disconnect",
+  "first_text_ms": null,
+  "trace": {
+    "tools": [],
+    "filters": {
+      "role": "user",
+      "status": "current",
+      "tenant": "aurora"
+    },
+    "revision": "bd34a0922c555639",
+    "total_ms": 131,
+    "retrieval": "baseline",
+    "history_pairs": 0
+  },
+  "attempts": []
+}

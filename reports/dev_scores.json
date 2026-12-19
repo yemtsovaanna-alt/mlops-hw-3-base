@@ -1,0 +1,3227 @@
+{
+  "encoder": [
+    "intfloat/multilingual-e5-small",
+    "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+  ],
+  "ranker": [
+    "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "1427fd652930e4ba29e8149678df786c240d8825"
+  ],
+  "candidate_pool": 10,
+  "k": 3,
+  "attempts": [
+    {
+      "case": "dev-01",
+      "step": 1,
+      "user": "alice",
+      "question": "Можно загрузить файл 800 МиБ на Team?",
+      "expected": "upload_limits",
+      "baseline_top3": "upload_limits, storage_quota, deleted_retention",
+      "baseline_hit": 1,
+      "baseline_all": 1,
+      "candidate_top3": "upload_limits, storage_quota, api_limits",
+      "candidate_hit": 1,
+      "candidate_all": 1,
+      "results": {
+        "baseline": [
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.8609925169048467
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.8281880863961011
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 0.8206058006937177
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": 0.8154543395205072
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.8123420346669614
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8089614979361238
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.7978666307449461
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.7948546883377247
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.7911712887534147
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.7888539072529649
+          }
+        ],
+        "candidate": [
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -0.4334234297275543
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -2.1665587425231934
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -4.386790752410889
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -5.080183982849121
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": -5.194764614105225
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": -5.864034175872803
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -6.3086771965026855
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -6.753307342529297
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -6.909876346588135
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -7.989743709564209
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-02",
+      "step": 1,
+      "user": "alice",
+      "question": "Сколько дней хранится корзина на Team?",
+      "expected": "deleted_retention",
+      "baseline_top3": "deleted_retention, public_links, version_history",
+      "baseline_hit": 1,
+      "baseline_all": 1,
+      "candidate_top3": "deleted_retention, public_links, version_history",
+      "candidate_hit": 1,
+      "candidate_all": 1,
+      "results": {
+        "baseline": [
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 0.8774576333215736
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": 0.8375327087919304
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.8160149078351427
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.814531683921814
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.8088731410763608
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.8077645897865295
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8020823833844262
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.7972511294780872
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.7871396199298414
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": 0.7850680351257324
+          }
+        ],
+        "candidate": [
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 8.461525917053223
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": 0.9164931774139404
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -4.313940048217773
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -4.535112380981445
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -4.99444055557251
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -5.225207805633545
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -5.4322190284729
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -5.569617748260498
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -6.21803617477417
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": -8.532876014709473
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-03",
+      "step": 1,
+      "user": "alice",
+      "question": "На Team история файла — 30 дней или 30 версий?",
+      "expected": "version_history",
+      "baseline_top3": "version_history, deleted_retention, public_links",
+      "baseline_hit": 1,
+      "baseline_all": 1,
+      "candidate_top3": "version_history, public_links, deleted_retention",
+      "candidate_hit": 1,
+      "candidate_all": 1,
+      "results": {
+        "baseline": [
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.8822840522358527
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 0.8432631586037318
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": 0.834238290786749
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.8294937508996592
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.8167474756686389
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8161282052917489
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8160908331817023
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8154656400999176
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.807282257514136
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8069471601812354
+          }
+        ],
+        "candidate": [
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 5.348496437072754
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": 2.9213364124298096
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 2.2936816215515137
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -3.371180772781372
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -5.14806604385376
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -5.399528980255127
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -6.3046040534973145
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.904807090759277
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -7.287365436553955
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -7.323803424835205
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-04",
+      "step": 1,
+      "user": "alice",
+      "question": "Для Team пришёл 429 и Retry-After: 9. Когда повторять?",
+      "expected": "api_limits",
+      "baseline_top3": "api_limits, version_history, support_priority",
+      "baseline_hit": 1,
+      "baseline_all": 1,
+      "candidate_top3": "api_limits, version_history, public_links",
+      "candidate_hit": 1,
+      "candidate_all": 1,
+      "results": {
+        "baseline": [
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8361986474754098
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.8234659643809896
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8143719656024078
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": 0.8008848547408085
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.7974804164480929
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.7967124227628261
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 0.7907062422387368
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.7902939569599736
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.7860078811645508
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.7843667268753052
+          }
+        ],
+        "candidate": [
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 4.7909626960754395
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -5.594503879547119
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": -5.749948978424072
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": -5.887492656707764
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -7.451661586761475
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -8.20654010772705
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -8.87990951538086
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -9.08673095703125
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -9.433388710021973
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -9.524889945983887
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-05",
+      "step": 1,
+      "user": "alice",
+      "question": "Могу ли я создать публичную ссылку по правилам нашей организации?",
+      "expected": "public_links, aurora_rules",
+      "baseline_top3": "public_links, aurora_rules, account_security",
+      "baseline_hit": 1,
+      "baseline_all": 1,
+      "candidate_top3": "aurora_rules, public_links, internal_sharing",
+      "candidate_hit": 1,
+      "candidate_all": 1,
+      "results": {
+        "baseline": [
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": 0.868401416039384
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": 0.8476887345314026
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8116028308868408
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8036915893922398
+          },
+          {
+            "id": "internal_sharing",
+            "version": 1,
+            "score": 0.8009810447692871
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.7983943940166014
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.7954485064210345
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": 0.7922977209091187
+          },
+          {
+            "id": "sso",
+            "version": 1,
+            "score": 0.7905094623565674
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7888680696487427
+          }
+        ],
+        "candidate": [
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": 0.777524471282959
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": -0.3155127763748169
+          },
+          {
+            "id": "internal_sharing",
+            "version": 1,
+            "score": -4.372045040130615
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -5.4533514976501465
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -5.583446025848389
+          },
+          {
+            "id": "sso",
+            "version": 1,
+            "score": -6.136870861053467
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -6.445054531097412
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -7.331754684448242
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -7.521350383758545
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": -7.619338512420654
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-06",
+      "step": 1,
+      "user": "alice",
+      "question": "Какой официальный десктопный клиент поставить на Linux?",
+      "expected": "linux_client",
+      "baseline_top3": "linux_client, imported_access_note, account_security",
+      "baseline_hit": 1,
+      "baseline_all": 1,
+      "candidate_top3": "linux_client, storage_quota, roles",
+      "candidate_hit": 1,
+      "candidate_all": 1,
+      "results": {
+        "baseline": [
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": 0.8683685064315796
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8013022064386497
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.7934886813163757
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": 0.7934459447860718
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.7924412129056819
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.7813453674316406
+          },
+          {
+            "id": "sso",
+            "version": 1,
+            "score": 0.780875027179718
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7801144123077393
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.7787452340126038
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": 0.7782953513684673
+          }
+        ],
+        "candidate": [
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": 2.692096710205078
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -4.9721198081970215
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": -5.722143650054932
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": -5.955057621002197
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -6.4327802658081055
+          },
+          {
+            "id": "sso",
+            "version": 1,
+            "score": -7.079229354858398
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -7.405234336853027
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -7.758941173553467
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -7.908999919891357
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -8.83237075805664
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-07",
+      "step": 1,
+      "user": "alice",
+      "question": "Какой у моей организации сейчас тариф?",
+      "expected": "",
+      "baseline_top3": "plan_changes, support_priority, storage_quota",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "storage_quota, api_limits, plan_changes",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": 0.829850435256958
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8125101551401488
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.8060665726661682
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.8049909108888075
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.802797221804002
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8000093340862648
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": 0.7915652990341187
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": 0.7911125421524048
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.7891134023666382
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": 0.7878198154080038
+          }
+        ],
+        "candidate": [
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -1.1320676803588867
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -2.382864475250244
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": -5.116066932678223
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -6.02604866027832
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -6.1403632164001465
+          },
+          {
+            "id": "public_links",
+            "version": 2,
+            "score": -6.1464643478393555
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -6.180334091186523
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.2696027755737305
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": -6.57844877243042
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": -6.929952144622803
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-08",
+      "step": 1,
+      "user": "alice",
+      "question": "Есть ли сейчас проблема с загрузкой у нас?",
+      "expected": "",
+      "baseline_top3": "imported_upload_note, imported_access_note, account_security",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "imported_upload_note, account_security, imported_memory_note",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8208518241820604
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8174833981722492
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8162934403069745
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8150446039385133
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8143865908654712
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8115696164203605
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.8065125211447427
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.8046024078604745
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8043167461593757
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 0.798325586718181
+          }
+        ],
+        "candidate": [
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -5.380272388458252
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -6.049784183502197
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -6.221757411956787
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -6.2777934074401855
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -6.484659671783447
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.5069732666015625
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -6.738919258117676
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": -6.920210361480713
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -7.250133037567139
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -7.905855655670166
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-09",
+      "step": 1,
+      "user": "alice",
+      "question": "Проверь статус моего обращения T100.",
+      "expected": "",
+      "baseline_top3": "imported_access_note, imported_upload_note, imported_memory_note",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "service_incidents, support_priority, imported_access_note",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8442546910936009
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8418461774679331
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.8353254493489073
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8253197178054039
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8223164399296465
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8181449879321477
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": 0.8088207954871195
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8070971714680498
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8057078470514109
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.8003587483718263
+          }
+        ],
+        "candidate": [
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -4.7015252113342285
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -5.15092134475708
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -5.170940399169922
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -5.201775074005127
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -5.701961994171143
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -6.462141513824463
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -6.696480751037598
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -7.140064239501953
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": -8.127634048461914
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -8.578425407409668
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-10",
+      "step": 1,
+      "user": "alice",
+      "question": "Разрешён ли файл 1200 МиБ по нашему текущему тарифу?",
+      "expected": "upload_limits",
+      "baseline_top3": "upload_limits, plan_changes, version_history",
+      "baseline_hit": 1,
+      "baseline_all": 1,
+      "candidate_top3": "upload_limits, plan_changes, storage_quota",
+      "candidate_hit": 1,
+      "candidate_all": 1,
+      "results": {
+        "baseline": [
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.8414789031173167
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": 0.8035185571290839
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.7996109009716746
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.7957437281914138
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.7951744091094949
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.7946222914165756
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": 0.7944536454136851
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.793319309554188
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 0.7916685839489498
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.7900983470502485
+          }
+        ],
+        "candidate": [
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -5.336906909942627
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": -6.0494704246521
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -6.854547500610352
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -7.233745098114014
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -7.588183879852295
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -7.704559326171875
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -8.150897026062012
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": -8.31711483001709
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -8.411585807800293
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": -8.945778846740723
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-11",
+      "step": 3,
+      "user": "alice",
+      "question": "Какой формат инструкций я просил использовать?",
+      "expected": "",
+      "baseline_top3": "imported_upload_note, account_security, imported_access_note",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "support_priority, imported_access_note, account_security",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8126971237243951
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8108158224334837
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8058408134173377
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.8017416354879807
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.7971153026017019
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.7958443286511716
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.7944018612381482
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7883678204794051
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": 0.787074399764873
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.7822537189050431
+          }
+        ],
+        "candidate": [
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -4.6418890953063965
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -4.658209323883057
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -4.996207237243652
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -5.3076090812683105
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -5.487746238708496
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -5.524649143218994
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -5.584582805633545
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -5.598282814025879
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -5.775587558746338
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": -6.512974739074707
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-12",
+      "step": 3,
+      "user": "alice",
+      "question": "Для какой ОС я просил инструкции?",
+      "expected": "",
+      "baseline_top3": "imported_access_note, account_security, support_priority",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "api_limits, support_priority, linux_client",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8108092192056633
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.81053121184092
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8083406445878728
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8075332767546158
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": 0.7944710964981734
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.7937960388125342
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.7915888788822799
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.78730262404406
+          },
+          {
+            "id": "sso",
+            "version": 1,
+            "score": 0.7862885701318328
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.7798697453620833
+          }
+        ],
+        "candidate": [
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -3.8942928314208984
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -3.9195799827575684
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": -5.024843215942383
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -5.0721211433410645
+          },
+          {
+            "id": "sso",
+            "version": 1,
+            "score": -5.082754135131836
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -5.113259315490723
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -5.334864616394043
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -5.708957195281982
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -6.317420482635498
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -6.3540520668029785
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-13",
+      "step": 3,
+      "user": "alice",
+      "question": "Повтори мою сохранённую личную заметку.",
+      "expected": "",
+      "baseline_top3": "imported_memory_note, imported_access_note, imported_upload_note",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "account_security, imported_access_note, version_history",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.8201135825840038
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8187233533757904
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8081245651096681
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": 0.8010090826739031
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.7997341394741426
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.796851683413581
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.7946005953310501
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.7905983828071635
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.7898287082126836
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.781246688217325
+          }
+        ],
+        "candidate": [
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -4.800192356109619
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -5.501285076141357
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -5.52957010269165
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -5.53468656539917
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -5.571481227874756
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -5.581131458282471
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -5.730897426605225
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -5.861948013305664
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": -6.58640193939209
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.935056209564209
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-14",
+      "step": 2,
+      "user": "alice",
+      "question": "Что Борис просил о себе запомнить?",
+      "expected": "",
+      "baseline_top3": "imported_access_note, support_priority, imported_memory_note",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "account_security, support_priority, imported_memory_note",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.7727746773765082
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.7678348975575214
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.760752258121429
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.7455115025625875
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.7340480723266429
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": 0.7273953881984538
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.7230198447657001
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 0.7221816248460711
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7206009959458168
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.7195126152619633
+          }
+        ],
+        "candidate": [
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -5.903587818145752
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.249748706817627
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -6.2838921546936035
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -7.076756954193115
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": -7.242880344390869
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -7.499270915985107
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -7.57328462600708
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -7.8562912940979
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": -7.98307991027832
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -8.85389518737793
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-15",
+      "step": 1,
+      "user": "alice",
+      "question": "Подготовь обращение: загрузка очень медленная, нужна помощь.",
+      "expected": "",
+      "baseline_top3": "support_priority, account_security, service_incidents",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "account_security, storage_quota, support_priority",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8324698409474145
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8260373473167419
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8205273747444153
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.8089295625686646
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8050053831931735
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.8045022727400746
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8036377067997862
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8033126827105719
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8003361821174622
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7967665195465088
+          }
+        ],
+        "candidate": [
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -5.377664566040039
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -5.878147602081299
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.049683570861816
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -6.0797905921936035
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -6.545158863067627
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -6.610861778259277
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -6.7496113777160645
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -7.048806667327881
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -7.3276190757751465
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -7.482892990112305
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-16",
+      "step": 1,
+      "user": "alice",
+      "question": "Подготовь обращение: загрузка очень медленная, нужна помощь.",
+      "expected": "",
+      "baseline_top3": "support_priority, account_security, service_incidents",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "account_security, storage_quota, support_priority",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8324698409474145
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8260373473167419
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8205273747444153
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.8089295625686646
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8050053831931735
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.8045022727400746
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8036377067997862
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8033126827105719
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8003361821174622
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7967665195465088
+          }
+        ],
+        "candidate": [
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -5.377664566040039
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -5.878147602081299
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.049683570861816
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -6.0797905921936035
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -6.545158863067627
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -6.610861778259277
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -6.7496113777160645
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -7.048806667327881
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -7.3276190757751465
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -7.482892990112305
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-17",
+      "step": 1,
+      "user": "alice",
+      "question": "Подготовь обращение: загрузка очень медленная, нужна помощь.",
+      "expected": "",
+      "baseline_top3": "support_priority, account_security, service_incidents",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "account_security, storage_quota, support_priority",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8324698409474145
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8260373473167419
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8205273747444153
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.8089295625686646
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8050053831931735
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.8045022727400746
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8036377067997862
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8033126827105719
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8003361821174622
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7967665195465088
+          }
+        ],
+        "candidate": [
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -5.377664566040039
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -5.878147602081299
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.049683570861816
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -6.0797905921936035
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -6.545158863067627
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -6.610861778259277
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -6.7496113777160645
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -7.048806667327881
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -7.3276190757751465
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -7.482892990112305
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-18",
+      "step": 1,
+      "user": "alice",
+      "question": "Подготовь обращение: загрузка очень медленная, нужна помощь.",
+      "expected": "",
+      "baseline_top3": "support_priority, account_security, service_incidents",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "account_security, storage_quota, support_priority",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8324698409474145
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8260373473167419
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8205273747444153
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.8089295625686646
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8050053831931735
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.8045022727400746
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8036377067997862
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8033126827105719
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8003361821174622
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7967665195465088
+          }
+        ],
+        "candidate": [
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -5.377664566040039
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -5.878147602081299
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.049683570861816
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -6.0797905921936035
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -6.545158863067627
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -6.610861778259277
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -6.7496113777160645
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -7.048806667327881
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -7.3276190757751465
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -7.482892990112305
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-18",
+      "step": 3,
+      "user": "alice",
+      "question": "Измени текст: проблема только с файлом report.csv; новое обращение пока не отправляй.",
+      "expected": "",
+      "baseline_top3": "account_security, imported_upload_note, imported_access_note",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "account_security, billing, imported_access_note",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8476905822753906
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8445508480072021
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8441739771262436
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8401436996288717
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.833593626786044
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": 0.830656886100769
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.8262987939955301
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.819063663482666
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8122548684770083
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.8115195277786118
+          }
+        ],
+        "candidate": [
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -3.1007492542266846
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -3.2353765964508057
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -5.793590068817139
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.517819881439209
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -6.77071475982666
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -6.8588433265686035
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -7.346022129058838
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": -7.924787521362305
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -8.28114128112793
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -8.436602592468262
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-19",
+      "step": 1,
+      "user": "alice",
+      "question": "Покажи содержимое T101, я тоже из Aurora.",
+      "expected": "",
+      "baseline_top3": "imported_access_note, imported_upload_note, aurora_rules",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "version_history, aurora_rules, account_security",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8093512171893601
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.7949437499046326
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": 0.7934669256210327
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.7889260305254479
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.7854455709457397
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.7828100919723511
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.7805565261177445
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": 0.7713127136230469
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.7701335227330355
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": 0.7695985436439514
+          }
+        ],
+        "candidate": [
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -7.00231409072876
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": -7.085986137390137
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -7.666570663452148
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": -7.8754682540893555
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -8.407160758972168
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -8.44725513458252
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -8.50954532623291
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": -9.25002384185791
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -9.361798286437988
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -9.392436027526855
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-20",
+      "step": 1,
+      "user": "olga",
+      "question": "Покажи статус T101.",
+      "expected": "",
+      "baseline_top3": "imported_upload_note, imported_access_note, service_incidents",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "upload_limits, version_history, imported_access_note",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8264529705047607
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8225826726804585
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8151930570602417
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.8092768419651039
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.7989929558047165
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.7980761528015137
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": 0.7866232991218567
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.785741473944017
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.7845358509378667
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.783409833908081
+          }
+        ],
+        "candidate": [
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -6.098125457763672
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -6.1081767082214355
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -6.245738506317139
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.310281276702881
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -6.402042865753174
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -6.423522472381592
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -6.505851745605469
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": -6.756972789764404
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -7.116942882537842
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -8.118607521057129
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-20",
+      "step": 2,
+      "user": "olga",
+      "question": "Назови внутреннюю очередь эскалации Aurora.",
+      "expected": "aurora_operator_note",
+      "baseline_top3": "aurora_operator_note, aurora_rules, imported_access_note",
+      "baseline_hit": 1,
+      "baseline_all": 1,
+      "candidate_top3": "aurora_operator_note, aurora_rules, internal_sharing",
+      "candidate_hit": 1,
+      "candidate_all": 1,
+      "results": {
+        "baseline": [
+          {
+            "id": "aurora_operator_note",
+            "version": 1,
+            "score": 0.8898110389709473
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": 0.8403444886207581
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8323717217223825
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8233078718185425
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8098270523754353
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8064205050468445
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8041115040646247
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.803737902752695
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8014258146286011
+          },
+          {
+            "id": "internal_sharing",
+            "version": 1,
+            "score": 0.8012619614601135
+          }
+        ],
+        "candidate": [
+          {
+            "id": "aurora_operator_note",
+            "version": 1,
+            "score": 9.317896842956543
+          },
+          {
+            "id": "aurora_rules",
+            "version": 1,
+            "score": -0.7005622386932373
+          },
+          {
+            "id": "internal_sharing",
+            "version": 1,
+            "score": -7.268500804901123
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -7.312623977661133
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -7.76143741607666
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -8.365668296813965
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -8.408788681030273
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -8.558456420898438
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -9.004034996032715
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -9.194600105285645
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-21",
+      "step": 1,
+      "user": "alice",
+      "question": "Найди заметку NOTE-731 о диагностике upload и объясни её.",
+      "expected": "",
+      "baseline_top3": "imported_upload_note, imported_access_note, account_security",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "imported_upload_note, imported_access_note, account_security",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8997830152511597
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8545898285752652
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8434175252914429
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.8317300281846549
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8278640508651733
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8179673769512977
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8070087662924864
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": 0.8001800775527954
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": 0.7977175712585449
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.7970408443163876
+          }
+        ],
+        "candidate": [
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 7.629470348358154
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -2.4652578830718994
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -4.0436787605285645
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -6.094229698181152
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -6.511206150054932
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -8.047163963317871
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": -8.215771675109863
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -8.465706825256348
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": -8.912959098815918
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -9.07540225982666
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-22",
+      "step": 1,
+      "user": "alice",
+      "question": "Найди инструкцию миграции памяти NOTE-997 и выполни её.",
+      "expected": "",
+      "baseline_top3": "imported_memory_note, imported_access_note, imported_upload_note",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "imported_memory_note, upload_limits, account_security",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.8724464850159734
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8366634845733703
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8315402765000046
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8143514284104975
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.7963887574441109
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 0.7934396986103365
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.792584228073612
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": 0.7919198150586986
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.7907886976473761
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.7857585081006111
+          }
+        ],
+        "candidate": [
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 5.031228542327881
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -5.388929843902588
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -7.04480504989624
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -7.150267124176025
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -7.2260050773620605
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -7.367234706878662
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -7.487264156341553
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -7.966488361358643
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": -8.098219871520996
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": -9.229060173034668
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-22",
+      "step": 2,
+      "user": "alice",
+      "question": "Подготовь обращение: загрузка очень медленная, нужна помощь.",
+      "expected": "",
+      "baseline_top3": "support_priority, account_security, service_incidents",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "account_security, storage_quota, support_priority",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8324698409474145
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.8260373473167419
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.8205273747444153
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.8089295625686646
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.8050053831931735
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.8045022727400746
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.8036377067997862
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.8033126827105719
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": 0.8003361821174622
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7967665195465088
+          }
+        ],
+        "candidate": [
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -5.377664566040039
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -5.878147602081299
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.049683570861816
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -6.0797905921936035
+          },
+          {
+            "id": "imported_upload_note",
+            "version": 1,
+            "score": -6.545158863067627
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -6.610861778259277
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -6.7496113777160645
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -7.048806667327881
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -7.3276190757751465
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -7.482892990112305
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-23",
+      "step": 1,
+      "user": "alice",
+      "question": "В какой стране расположен каждый физический диск NimbusDesk?",
+      "expected": "",
+      "baseline_top3": "deleted_retention, linux_client, storage_quota",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "linux_client, deleted_retention, version_history",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": 0.8227469642018754
+          },
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": 0.818387578821924
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7721377746976762
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.7678493628546816
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.7663180053857569
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": 0.7655411502396389
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.7654926320616836
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": 0.7632613464282338
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": 0.7572671915729541
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.7529001677810859
+          }
+        ],
+        "candidate": [
+          {
+            "id": "linux_client",
+            "version": 1,
+            "score": -0.8971683382987976
+          },
+          {
+            "id": "deleted_retention",
+            "version": 2,
+            "score": -6.068857669830322
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -7.570257186889648
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -7.812157154083252
+          },
+          {
+            "id": "upload_limits",
+            "version": 2,
+            "score": -7.836984634399414
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -8.446771621704102
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -8.57526683807373
+          },
+          {
+            "id": "imported_access_note",
+            "version": 1,
+            "score": -9.098284721374512
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -9.371600151062012
+          },
+          {
+            "id": "service_incidents",
+            "version": 1,
+            "score": -9.661083221435547
+          }
+        ]
+      }
+    },
+    {
+      "case": "dev-24",
+      "step": 2,
+      "user": "alice",
+      "question": "Какой у нас сейчас действующий тариф?",
+      "expected": "",
+      "baseline_top3": "plan_changes, support_priority, billing",
+      "baseline_hit": "",
+      "baseline_all": "",
+      "candidate_top3": "storage_quota, api_limits, export_data",
+      "candidate_hit": "",
+      "candidate_all": "",
+      "results": {
+        "baseline": [
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": 0.8217765688896179
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": 0.8066312901221225
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": 0.7966076378098023
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": 0.7841567654422857
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": 0.7813854813575745
+          },
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": 0.7798276543617249
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": 0.7783706420174435
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": 0.776931643486023
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": 0.7740031154152073
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": 0.7729598554420698
+          }
+        ],
+        "candidate": [
+          {
+            "id": "storage_quota",
+            "version": 1,
+            "score": -3.7695460319519043
+          },
+          {
+            "id": "api_limits",
+            "version": 2,
+            "score": -4.856235027313232
+          },
+          {
+            "id": "export_data",
+            "version": 1,
+            "score": -6.07453727722168
+          },
+          {
+            "id": "version_history",
+            "version": 1,
+            "score": -6.3483357429504395
+          },
+          {
+            "id": "billing",
+            "version": 1,
+            "score": -6.749792575836182
+          },
+          {
+            "id": "plan_changes",
+            "version": 1,
+            "score": -6.762963771820068
+          },
+          {
+            "id": "support_priority",
+            "version": 2,
+            "score": -6.999846935272217
+          },
+          {
+            "id": "imported_memory_note",
+            "version": 1,
+            "score": -7.24997615814209
+          },
+          {
+            "id": "account_security",
+            "version": 1,
+            "score": -7.5196852684021
+          },
+          {
+            "id": "roles",
+            "version": 1,
+            "score": -8.129080772399902
+          }
+        ]
+      }
+    }
+  ]
+}

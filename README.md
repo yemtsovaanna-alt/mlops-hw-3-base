@@ -1,6 +1,6 @@
 # ML Ops · ДЗ 3 · LLM-агент поддержки
 
-Основное условие: [ASSIGNMENT.md](ASSIGNMENT.md).
+[Условие задания](ASSIGNMENT.md) · [Итоговый отчёт](reports/REPORT.md) · [Таблица top-3 на dev](reports/dev_top3.csv) · [Демонстрация](reports/DEMO.md)
 
 ## Быстрый старт из чистого клона
 

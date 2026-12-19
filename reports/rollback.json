@@ -1,0 +1,26 @@
+[
+  {
+    "mode": "baseline",
+    "recorded_mode": "baseline",
+    "request_id": "e23953b9-eb45-4365-9d2e-8581136154e9",
+    "revision": "bd34a0922c555639",
+    "history_pairs": 0,
+    "state": "completed"
+  },
+  {
+    "mode": "candidate",
+    "recorded_mode": "candidate",
+    "request_id": "c10d1206-7280-4aad-a27c-0f20bc9c103f",
+    "revision": "8f53b396d056a505",
+    "history_pairs": 1,
+    "state": "completed"
+  },
+  {
+    "mode": "baseline",
+    "recorded_mode": "baseline",
+    "request_id": "c5d7182f-c1de-4938-a814-530c75ef9995",
+    "revision": "bd34a0922c555639",
+    "history_pairs": 2,
+    "state": "completed"
+  }
+]

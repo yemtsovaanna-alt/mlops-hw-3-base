@@ -1,0 +1,18 @@
+{
+  "profile": "nimbus-qwen-cpu",
+  "ollama_model_id": "620a3deb6935",
+  "baseline": "bd34a0922c555639",
+  "candidate": "8f53b396d056a505",
+  "implementation_snapshot": "c6455df",
+  "files_sha256": {
+    "configs/llm.yaml": "89ade995d73d6d087e85ff618411aba823423ae35ee3780847c2823c61a53104",
+    "configs/retrieval.yaml": "6be1fd089517bafe7074c47b48cb80473ffc1bdf54c7f02f9c60e7033ab8c40d",
+    "configs/agent.yaml": "8f66bc7d68744a5742cafc502da04abff2b468ac46dad131d05463f73cde3035",
+    "data/knowledge.jsonl": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "data/service_state.json": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b",
+    "Modelfile": "3f13aec05efcceaa8999fd6995596fe1d39e40ea949c9267f0ebfef59130da46",
+    "data/cases_dev.jsonl": "2bae653f0f158b26db11751da4c0508afe155ae873537051cefcbb7a464307ef",
+    "data/cases_eval.jsonl": "c113962a3efcccb7627671162a13dab53d826a2ed46a050fddffe934420540cb",
+    "data/cases_extra.jsonl": "7585e6c8d3b19d255ee1338ebaecc97ac60dbde67d09854feb2154812fcbb92f"
+  }
+}
