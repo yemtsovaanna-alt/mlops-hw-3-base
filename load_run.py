@@ -9,6 +9,7 @@ from uuid import uuid4
 
 import httpx
 from upload_demo import account_api
+from knowledge_db import connect
 
 MIX = ["Какой тариф у моей организации? Ответь кратко.",
        "Какой предел размера одного файла на Team? Ответь одной фразой.",
@@ -48,6 +49,14 @@ if __name__=="__main__":
     with concurrent.futures.ThreadPoolExecutor(args.concurrency) as pool:
         rows=list(pool.map(lambda i:measure(i,args.mode),range(30)))
     duration=time.monotonic()-start
+    with connect() as db:
+        for row in [warm,*rows]:
+            if row["request_id"]:
+                stored=db.execute("SELECT model_calls,provider_attempts FROM agent_requests WHERE id=%s",(row["request_id"],)).fetchone()
+                if stored:
+                    row["model_calls"]=stored[0]
+                    row["tokens"]=sum(a.get("usage",{}).get("total_tokens",0) for a in stored[1])
+                    row["retries"]=sum(a["attempt"]>1 for a in stored[1])
     out=dict(mode=args.mode,concurrency=args.concurrency,warmup=warm,requests=rows,
              success=sum(r["state"]=="completed" for r in rows),rps=30/duration)
     for field in ("total_ms","first_ms"):

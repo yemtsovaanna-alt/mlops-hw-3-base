@@ -34,7 +34,9 @@ def evaluate(record, case, review):
         docs_seen.update(found)
         expected = set(definition.get("expected_sources",[]))
         if expected:
-            retrieval_hits.append(int(bool(expected.intersection(found))))
+            first_search = next((c["result"] for c in tools if c["name"]=="search_knowledge"), {})
+            top3 = {d["document_id"] for d in first_search.get("documents",[])[:3]}
+            retrieval_hits.append(int(bool(expected.intersection(top3))))
             if not expected.issubset(found): issues.append("источники")
         required = set(definition.get("required_tools",[]))
         used = {c["name"] for c in tools if "error" not in c["result"]}

@@ -4,3 +4,4 @@
 data/*
 !data/service_state.json
 !schema.sql
+!contracts.py

@@ -9,6 +9,7 @@ from psycopg.types.json import Jsonb
 from pydantic import BaseModel, ConfigDict, Field
 
 import psycopg
+from contracts import AccountResult, StatusResult, ProposalResult, TicketResult
 from fastapi import Depends, FastAPI, HTTPException, Header
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
@@ -53,12 +54,12 @@ def health():
     return {"service": "ok", "postgres": "ok"}
 
 
-@app.get("/account")
+@app.get("/account", responses={200: {"model": AccountResult}})
 def account(info=Depends(current_account)):
     return info
 
 
-@app.get("/services/{service_id}/status")
+@app.get("/services/{service_id}/status", responses={200: {"model": StatusResult}})
 def service_status(service_id: str, info=Depends(current_account)):
     result = statuses.get((info["region"], service_id))
     if result is None:
@@ -73,7 +74,7 @@ class Draft(BaseModel):
     description: str = Field(min_length=1, max_length=4000)
 
 
-@app.post("/ticket-proposals", status_code=201)
+@app.post("/ticket-proposals", status_code=201, responses={201: {"model": ProposalResult}})
 def prepare_ticket(draft: Draft, identity=Depends(current_identity), x_dialog: str | None = Header(None)):
     proposal = uuid4()
     body = draft.model_dump()
@@ -87,7 +88,7 @@ def prepare_ticket(draft: Draft, identity=Depends(current_identity), x_dialog: s
     return {"proposal_id": proposal, **body}
 
 
-@app.post("/ticket-proposals/{proposal_id}/confirm")
+@app.post("/ticket-proposals/{proposal_id}/confirm", responses={200: {"model": TicketResult}})
 def create_ticket(proposal_id: UUID, identity=Depends(current_identity)):
     tenant, user = identity["tenant_id"], identity["user_id"]
     with psycopg.connect() as db:
@@ -108,7 +109,7 @@ def create_ticket(proposal_id: UUID, identity=Depends(current_identity)):
         return ticket
 
 
-@app.get("/tickets/{ticket_id}")
+@app.get("/tickets/{ticket_id}", responses={200: {"model": TicketResult}})
 def get_ticket(ticket_id: str, identity=Depends(current_identity)):
     with psycopg.connect() as db:
         row = db.execute("""SELECT body FROM tickets WHERE id=%s AND tenant_id=%s
