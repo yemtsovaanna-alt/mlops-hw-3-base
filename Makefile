@@ -16,7 +16,7 @@ health:
 	docker compose exec -T db pg_isready -U nimbus -d nimbus
 	curl -fsS http://127.0.0.1:$(NIMBUS_DOMAIN_PORT)/health
 	curl -fsS http://127.0.0.1:$(NIMBUS_AGENT_PORT)/health
-	@curl -fsS http://127.0.0.1:11434/api/tags >/dev/null && echo "Ollama available" || echo "Ollama unavailable"
+	$(PYTHON) tools/model_health.py
 down:
 	$(PYTHON) tools/server.py stop
 	docker compose down
@@ -26,7 +26,7 @@ clean:
 
 .PHONY: test validate summary package deps
 deps:
-	$(PYTHON) -m pip install -r requirements-retrieval.txt
+	$(PYTHON) -m pip install -r requirements-retrieval.txt -c requirements-lock.txt
 validate:
 	$(PYTHON) tools/validate_data.py
 test: validate
