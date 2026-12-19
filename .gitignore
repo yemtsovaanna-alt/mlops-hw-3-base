@@ -1,0 +1,6 @@
+.nimbus.env
+__pycache__/
+*.pyc
+.venv/
+dist/
+.run/

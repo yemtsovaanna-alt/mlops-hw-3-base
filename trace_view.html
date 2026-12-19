@@ -1,0 +1,12 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>NimbusDesk · Трассы</title>
+<style>body{max-width:72rem;margin:3rem auto;font:16px system-ui;color:#192838;padding:0 1rem}input,button,select{padding:.5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f7;padding:1rem}summary{cursor:pointer;padding:.4rem}label{display:block;margin:1rem 0}</style>
+<h1>Трассы запросов</h1><label>Тестовый токен <input id="token" type="password" autocomplete="off"></label>
+<button id="list">Показать мои запросы</button><select id="requests" aria-label="Запрос"></select>
+<p id="status"></p><section id="detail"></section>
+<script>
+const node=id=>document.getElementById(id);
+async function get(path){const r=await fetch(path,{headers:{Authorization:'Bearer '+node('token').value}});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
+function section(label,value){const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('pre');s.textContent=label;p.textContent=JSON.stringify(value,null,2);d.append(s,p);node('detail').append(d)}
+async function show(){node('detail').replaceChildren();if(!node('requests').value)return;try{const t=await get('/traces/'+node('requests').value);node('status').textContent=t.state+' · первый текст '+(t.first_text_ms??'—')+' мс · всего '+(t.trace.total_ms??'—')+' мс';section('Контекст и память',t.trace);for(const a of t.attempts)section('LLM · шаг '+a.step+' · попытка '+a.attempt+' · '+a.duration_ms+' мс',a);for(const a of t.trace.tools||[])section(a.name+' · '+a.duration_ms+' мс',a)}catch(e){node('status').textContent=e.message}}
+node('requests').onchange=show;node('list').onclick=async()=>{try{node('requests').replaceChildren();for(const t of await get('/trace-list'))node('requests').add(new Option(t.started_at+' · '+t.state+' · '+t.request_id,t.request_id));await show()}catch(e){node('status').textContent=e.message}};
+</script></html>

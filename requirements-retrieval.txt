@@ -1,0 +1,9 @@
+numpy==2.5.5
+sentence-transformers==5.1.2
+torch==2.16.0
+transformers==4.57.6
+psycopg[binary]==3.2.9
+PyYAML==6.0.5
+fastapi==0.115.12
+uvicorn==0.34.2
+httpx==0.28.1

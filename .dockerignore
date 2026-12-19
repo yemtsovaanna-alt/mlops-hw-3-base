@@ -1,0 +1,6 @@
+**
+!domain_api.py
+!data/
+data/*
+!data/service_state.json
+!schema.sql

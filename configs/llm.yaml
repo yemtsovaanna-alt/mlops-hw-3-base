@@ -1,0 +1,11 @@
+default_provider: openai
+ollama:
+  model: nimbus-qwen-cpu
+  endpoint: http://127.0.0.1:11434
+  max_tokens: 512
+  timeout_seconds: 180
+openai:
+  model: gpt-4o-mini
+  endpoint: https://api.openai.com
+  max_tokens: 500
+  timeout_seconds: 30
