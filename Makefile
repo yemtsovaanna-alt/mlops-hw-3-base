@@ -1,5 +1,6 @@
 CONFIG ?= baseline
 CONCURRENCY ?= 4
+RUN_DIR ?= runs/$(shell date +%Y%m%d-%H%M%S)
 NIMBUS_DOMAIN_PORT ?= 58001
 NIMBUS_AGENT_PORT ?= 58002
 export CONFIG
@@ -41,7 +42,7 @@ agent-api:
 
 .PHONY: eval load switch release-check
 eval:
-	$(PYTHON) experiment.py $(CONFIG) --out reports/$(CONFIG).jsonl
+	$(PYTHON) experiment.py $(CONFIG) --out $(RUN_DIR)/$(CONFIG).jsonl
 load:
 	$(PYTHON) load_run.py $(CONFIG) $(CONCURRENCY)
 switch:
