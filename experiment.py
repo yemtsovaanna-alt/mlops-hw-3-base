@@ -23,6 +23,7 @@ from upload_demo import ROOT, account_api, domain_call
 class LostResponse:
     """Test-only ASGI transport: fail after the domain transaction commits."""
     armed = False
+    truncate = False
 
     async def __call__(self, scope, receive, send):
         if self.armed and scope.get("path", "").endswith("/confirm"):
@@ -30,6 +31,9 @@ class LostResponse:
             async def discard(event):
                 pass
             await domain(scope, receive, discard)
+            if self.truncate:
+                await send({"type":"http.response.start","status":200,"headers":[(b"content-length",b"128")]})
+                await send({"type":"http.response.body","body":b"{","more_body":True})
             # uvicorn returns a transport-level 500 because no response was started.
             return
         await domain(scope, receive, send)

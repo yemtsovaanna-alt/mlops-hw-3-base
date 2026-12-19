@@ -7,6 +7,7 @@ import re
 import sys
 from collections import Counter
 from pathlib import Path
+from http.client import IncompleteRead
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
@@ -117,6 +118,8 @@ def read_domain(request):
             return json.load(response)
     except HTTPError as exc:
         return {"error": "domain_http_error", "status": exc.code}
+    except (IncompleteRead, ConnectionResetError):
+        return {"error": "domain_response_lost"}
     except (URLError, TimeoutError):
         return {"error": "domain_unavailable"}
 

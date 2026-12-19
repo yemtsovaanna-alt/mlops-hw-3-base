@@ -58,3 +58,4 @@ ALTER TABLE agent_requests ADD COLUMN IF NOT EXISTS provider_attempts jsonb NOT 
 ALTER TABLE agent_requests ADD COLUMN IF NOT EXISTS trace jsonb NOT NULL DEFAULT '{}';
 ALTER TABLE ticket_proposals ADD COLUMN IF NOT EXISTS session_id text;
 ALTER TABLE ticket_proposals ADD COLUMN IF NOT EXISTS superseded boolean NOT NULL DEFAULT false;
+ALTER TABLE user_memory ADD COLUMN IF NOT EXISTS changed_at timestamptz NOT NULL DEFAULT now();

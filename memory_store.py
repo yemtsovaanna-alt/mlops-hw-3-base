@@ -23,6 +23,7 @@ def write(actor, key, value):
             VALUES (%s,%s,%s,%s,%s::vector)
             ON CONFLICT(tenant_id,user_id,memory_key) DO UPDATE SET
                 version=user_memory.version+(user_memory.value IS DISTINCT FROM excluded.value)::int,
+                changed_at=CASE WHEN user_memory.value IS DISTINCT FROM excluded.value THEN now() ELSE user_memory.changed_at END,
                 deleted=false, value=excluded.value, embedding=excluded.embedding
             RETURNING version""", (actor["tenant_id"], actor["user_id"], key, value, embedding)).fetchone()
     return {"key": key, "version": version, "value": value}
@@ -30,7 +31,7 @@ def write(actor, key, value):
 
 def forget(actor, key):
     with connect() as db:
-        db.execute("""UPDATE user_memory SET deleted=true, version=version+1, value=NULL, embedding=NULL
+        db.execute("""UPDATE user_memory SET changed_at=now(), deleted=true, version=version+1, value=NULL, embedding=NULL
             WHERE tenant_id=%s AND user_id=%s AND memory_key=%s AND NOT deleted""",
             (actor["tenant_id"], actor["user_id"], key))
     return {"key": key, "deleted": True}

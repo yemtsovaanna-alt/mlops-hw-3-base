@@ -215,7 +215,9 @@ async def send(session_id: str, message: Message, principal=Depends(identity)):
             db.close()
             return StreamingResponse(iter(frames), media_type="text/event-stream")
         history = db.execute("SELECT question,answer FROM agent_requests WHERE " + where +
-                             " AND state='completed' ORDER BY started_at DESC LIMIT 8", scope).fetchall()
+                             " AND state='completed' AND started_at >= COALESCE((SELECT max(changed_at) FROM user_memory "
+                             "WHERE tenant_id=%s AND user_id=%s),'-infinity'::timestamptz) ORDER BY started_at DESC LIMIT 8",
+                             scope + scope[:2]).fetchall()
         rid = uuid4()
         db.execute("""INSERT INTO agent_requests(id,tenant_id,user_id,session_id,idem_key,question,retrieval,state)
                       VALUES(%s,%s,%s,%s,%s,%s,%s,'running')""", (rid,) + args + (message.text, message.retrieval))
