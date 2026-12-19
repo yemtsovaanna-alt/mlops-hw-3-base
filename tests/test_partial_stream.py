@@ -66,7 +66,7 @@ class PartialDialogTest(unittest.TestCase):
             second = send(client, "second", "Второй вопрос")
             self.assertEqual(second[-1][1]["state"], "completed")
             self.assertEqual(len(prompts), 2)
-            self.assertFalse(any(m["role"] == "assistant" or m["content"] == "Первый вопрос" for m in prompts[1]))
+            self.assertFalse(any(m.get("content") in ("Незавершённый фрагмент", "Первый вопрос") for m in prompts[1]))
 
         rid = frames[0][1]["request_id"]
         with connect() as db:

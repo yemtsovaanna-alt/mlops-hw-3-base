@@ -9,6 +9,7 @@ import time
 from contextlib import contextmanager
 from pathlib import Path
 from uuid import uuid4
+from unittest.mock import patch
 
 import uvicorn
 from fastapi.testclient import TestClient
@@ -39,6 +40,13 @@ fault_proxy = LostResponse()
 
 @contextmanager
 def sandbox():
+    with patch.dict(os.environ):
+        with _sandbox():
+            yield
+
+
+@contextmanager
+def _sandbox():
     schema = "experiment_" + uuid4().hex
     with connect() as db:
         db.execute(sql.SQL("CREATE SCHEMA {}").format(sql.Identifier(schema)))
